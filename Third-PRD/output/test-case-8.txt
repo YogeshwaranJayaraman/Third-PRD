@@ -1,0 +1,154 @@
+========================================================
+                    CAMPUSTRACK
+========================================================
+       Student Academic Management System
+--------------------------------------------------------
+Enter Student ID: 
+STU008
+Enter Student Name: 
+Victor
+Enter Student Age: 
+10
+Invalid age. Enter a value between 15 and 35.
+
+Enter Student Age: 
+20
+Age Accepted.
+Enter email: 
+victor@122333
+Select course:
+1. BCA
+2. B.Sc Computer Science
+3. B.E/B.Tech
+4. MCA
+5. Other
+Enter course choice: 
+8
+Invalid course choice. Select a value from 1 to 5.
+
+Enter course choice: 
+1
+Coures selected: BCA
+Enter Semester (1-8): 
+5
+Enter career goal: 
+Become Software Developer
+Enter Java marks: 
+110
+Invalid mark. Enter a value between 0 and 100.
+
+Enter Java marks: 
+75
+Java marks accepted.
+Enter SQL marks: 
+112
+Invalid mark. Enter a value between 0 and 100.
+
+Enter SQL marks: 
+80
+SQL marks accepted.
+Enter Web Technology marks: 
+200
+Invalid mark. Enter a value between 0 and 100.
+
+Enter Web Technology marks: 
+90
+Webtechnology marks accepted.
+Enter Aptitude marks: 
+83
+Apitude marks accepted.
+Enter communication marks: 
+89
+Communication marks accepted.
+Enter total classes conducted: 
+0
+Invalid class conducted. Enter a value between 1 and 300.
+
+Enter total classes conducted: 
+100
+Enter classes attended: 
+120
+Invalid attendance. Attended classes cannot execeed 100.
+
+Enter classes attended: 
+80
+Attendance accepted.
+How many assignment scores do you want to enter? 
+5
+Enter score for assignment 1 (0-10,-1 to finish): 
+5
+Assignment score accepted.
+Enter score for assignment 2 (0-10,-1 to finish): 
+5
+Assignment score accepted.
+Enter score for assignment 3 (0-10,-1 to finish): 
+5
+Assignment score accepted.
+Enter score for assignment 4 (0-10,-1 to finish): 
+7
+Assignment score accepted.
+Enter score for assignment 5 (0-10,-1 to finish): 
+7
+Assignment score accepted.
+Semester Amount: ?33250
+Enter Amount Paid: 
+33250
+========================================================
+                 STUDENT SEMESTER REPORT
+========================================================
+Student ID                 :STU008
+Student Name               :Victor
+Age                        :20
+Email                      :victor@122333
+Course                     :BCA
+Semester                   :5
+Career Goal                :Become Software Developer
+
+---------------- ACADEMIC SUMMARY --------------------
+Java Marks                 :75
+SQL Marks                  :80
+Web Technology Marks       :90
+Aptitude Marks             :83
+Communication Marks        :89
+Total Marks                :417/500
+Percentage                 :83.40%
+Academic Result            :PASSED
+Grade                      :A
+
+---------------- ATTENDANCE SUMMARY ------------------
+Classes Conducted          :100
+Classes Attended           :80
+Attendance Percentage      :80.00%
+Attendance Status          :REGULAR
+
+---------------- ASSIGNMENT SUMMARY ------------------
+Valid Assignments          :5
+Assignment Total           :29
+Assignment Average         :5.80
+Assignment Status          :SATISFACTORY
+
+---------------- FEE SUMMARY -------------------------
+Base Semester Fee          :₹35000.00
+Scholarship Percentage     :5%
+Scholarship Amount         :₹1750.00
+Final Payable Fee          :₹33250.00
+Amount Paid                :₹33250.00
+Fee Balance                :₹0.00
+Fee Status                 :PAID
+
+---------------- FINAL STATUS ------------------------
+Semester Clearance         :CLEARED FOR NEXT SEMESTER
+
+---------------- FAILED CONDITIONS -------------------
+None
+
+---------------- RECOMMENDATIONS ---------------------
+Maintain the current performance in the next semester.
+
+========================================================
+Do you want to process another student?
+1. Yes
+0. No
+Enter choice: 
+0
+Thank you for using CampusTrack.

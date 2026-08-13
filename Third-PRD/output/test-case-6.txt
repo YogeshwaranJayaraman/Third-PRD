@@ -1,0 +1,112 @@
+Do you want to process another student?
+========================================================
+                    CAMPUSTRACK
+========================================================
+       Student Academic Management System
+--------------------------------------------------------
+Enter Student ID: 
+STU006
+Enter Student Name: 
+Kamal
+Enter Student Age: 
+24
+Enter email: 
+kamal@123
+Select course:
+1. BCA
+2. B.Sc Computer Science
+3. B.E/B.Tech
+4. MCA
+5. Other
+Enter course choice: 
+4
+Enter Semester (1-8): 
+7
+Enter career goal: 
+Become Java Developer
+Enter Java marks: 
+80
+Enter SQL marks: 
+70
+Enter Web Technology marks: 
+50
+Enter Aptitude marks: 
+40
+Enter communication marks: 
+50
+Enter total classes conducted: 
+100
+Enter classes attended: 
+80
+How many assignment scores do you want to enter? 
+4
+Enter score for assignment 1 (0-10,-1 to finish): 
+15
+Assignment 1 skipped: Score must be from 0 to 10.
+Enter score for assignment 2 (0-10,-1 to finish): 
+20
+Assignment 2 skipped: Score must be from 0 to 10.
+Enter score for assignment 3 (0-10,-1 to finish): 
+14
+Assignment 3 skipped: Score must be from 0 to 10.
+Enter score for assignment 4 (0-10,-1 to finish): 
+-1
+Assignment entry completed early
+Semester Amount: ?45000
+Enter Amount Paid: 
+40000
+========================================================
+                 STUDENT SEMESTER REPORT
+========================================================
+Student ID                 :STU006
+Student Name               :Kamal
+Age                        :24
+Email                      :kamal@123
+Course                     :MCA
+Semester                   :7
+Career Goal                :Become Java Developer
+
+---------------- ACADEMIC SUMMARY --------------------
+Java Marks                 :80
+SQL Marks                  :70
+Web Technology Marks       :50
+Aptitude Marks             :40
+Communication Marks        :50
+Total Marks                :290/500
+Percentage                 :58.00%
+Academic Result            :PASSED
+Grade                      :C
+
+---------------- ATTENDANCE SUMMARY ------------------
+Classes Conducted          :100
+Classes Attended           :80
+Attendance Percentage      :80.00%
+Attendance Status          :REGULAR
+
+---------------- ASSIGNMENT SUMMARY ------------------
+Valid Assignments          :0
+Assignment Total           :0
+Assignment Average         :0.00
+Assignment Status          :NEED IMPROVEMENT
+
+---------------- FEE SUMMARY -------------------------
+Base Semester Fee          :₹45000.00
+Scholarship Percentage     :0%
+Scholarship Amount         :₹0.00
+Final Payable Fee          :₹45000.00
+Amount Paid                :₹40000.00
+Fee Balance                :₹5000.00
+Fee Status                 :PENDING
+
+---------------- FINAL STATUS ------------------------
+Semester Clearance         :ACTION REQUIRED
+
+---------------- FAILED CONDITIONS -------------------
+Possible reasons include: 
+- No valid assignment score was entered
+- Semester fee is pending.
+
+---------------- RECOMMENDATIONS ---------------------
+Pay the pending semester fee before clearance.
+
+========================================================

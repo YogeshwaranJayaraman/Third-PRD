@@ -1,0 +1,53 @@
+========================================================
+                 STUDENT SEMESTER REPORT
+========================================================
+Student ID                 :STU007
+Student Name               :Sam
+Age                        :21
+Email                      :sam@1122
+Course                     :MCA
+Semester                   :6
+Career Goal                :Become a Java Backend Developer
+
+---------------- ACADEMIC SUMMARY --------------------
+Java Marks                 :99
+SQL Marks                  :100
+Web Technology Marks       :99
+Aptitude Marks             :100
+Communication Marks        :100
+Total Marks                :498/500
+Percentage                 :99.60%
+Academic Result            :PASSED
+Grade                      :A+
+
+---------------- ATTENDANCE SUMMARY ------------------
+Classes Conducted          :120
+Classes Attended           :115
+Attendance Percentage      :95.83%
+Attendance Status          :REGULAR
+
+---------------- ASSIGNMENT SUMMARY ------------------
+Valid Assignments          :5
+Assignment Total           :46
+Assignment Average         :9.20
+Assignment Status          :SATISFACTORY
+
+---------------- FEE SUMMARY -------------------------
+Base Semester Fee          :₹45000.00
+Scholarship Percentage     :10%
+Scholarship Amount         :₹4500.00
+Final Payable Fee          :₹40500.00
+Amount Paid                :₹40500.00
+Fee Balance                :₹0.00
+Fee Status                 :PAID
+
+---------------- FINAL STATUS ------------------------
+Semester Clearance         :CLEARED FOR NEXT SEMESTER
+
+---------------- FAILED CONDITIONS -------------------
+None
+
+---------------- RECOMMENDATIONS ---------------------
+Maintain the current performance in the next semester.
+
+========================================================

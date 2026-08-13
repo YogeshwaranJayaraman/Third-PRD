@@ -1,0 +1,54 @@
+========================================================
+                 STUDENT SEMESTER REPORT
+========================================================
+Student ID                 :STU002
+Student Name               :Jhon
+Age                        :21
+Email                      :john@123
+Course                     :B.E/B.Tech
+Semester                   :6
+Career Goal                :Become Java Developer
+
+---------------- ACADEMIC SUMMARY --------------------
+Java Marks                 :90
+SQL Marks                  :90
+Web Technology Marks       :90
+Aptitude Marks             :30
+Communication Marks        :90
+Total Marks                :390/500
+Percentage                 :78.00%
+Academic Result            :FAILED
+Grade                      :F
+
+---------------- ATTENDANCE SUMMARY ------------------
+Classes Conducted          :120
+Classes Attended           :100
+Attendance Percentage      :83.33%
+Attendance Status          :REGULAR
+
+---------------- ASSIGNMENT SUMMARY ------------------
+Valid Assignments          :5
+Assignment Total           :28
+Assignment Average         :5.60
+Assignment Status          :SATISFACTORY
+
+---------------- FEE SUMMARY -------------------------
+Base Semester Fee          :₹50000.00
+Scholarship Percentage     :0%
+Scholarship Amount         :₹0.00
+Final Payable Fee          :₹50000.00
+Amount Paid                :₹50000.00
+Fee Balance                :₹0.00
+Fee Status                 :PAID
+
+---------------- FINAL STATUS ------------------------
+Semester Clearance         :ACTION REQUIRED
+
+---------------- FAILED CONDITIONS -------------------
+Possible reasons include: 
+- Aptitude marks are below 35. 
+
+---------------- RECOMMENDATIONS ---------------------
+Revisit the failed subject and complete additional practice.
+
+========================================================

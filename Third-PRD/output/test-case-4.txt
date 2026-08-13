@@ -1,0 +1,56 @@
+========================================================
+                 STUDENT SEMESTER REPORT
+========================================================
+Student ID                 :STU004
+Student Name               :Suresh
+Age                        :23
+Email                      :suresh@123
+Course                     :BCA
+Semester                   :5
+Career Goal                :Become Data Analyst
+
+---------------- ACADEMIC SUMMARY --------------------
+Java Marks                 :80
+SQL Marks                  :80
+Web Technology Marks       :70
+Aptitude Marks             :89
+Communication Marks        :70
+Total Marks                :389/500
+Percentage                 :77.80%
+Academic Result            :PASSED
+Grade                      :A
+
+---------------- ATTENDANCE SUMMARY ------------------
+Classes Conducted          :100
+Classes Attended           :70
+Attendance Percentage      :70.00%
+Attendance Status          :SHORTAGE
+
+---------------- ASSIGNMENT SUMMARY ------------------
+Valid Assignments          :5
+Assignment Total           :32
+Assignment Average         :6.40
+Assignment Status          :SATISFACTORY
+
+---------------- FEE SUMMARY -------------------------
+Base Semester Fee          :₹35000.00
+Scholarship Percentage     :5%
+Scholarship Amount         :₹1750.00
+Final Payable Fee          :₹33250.00
+Amount Paid                :₹20000.00
+Fee Balance                :₹13250.00
+Fee Status                 :PENDING
+
+---------------- FINAL STATUS ------------------------
+Semester Clearance         :ACTION REQUIRED
+
+---------------- FAILED CONDITIONS -------------------
+Possible reasons include: 
+- Attendance is below 75%.
+- Semester fee is pending.
+
+---------------- RECOMMENDATIONS ---------------------
+Attend classes regularly and clear the attendance shortage.
+Pay the pending semester fee before clearance
+
+========================================================
